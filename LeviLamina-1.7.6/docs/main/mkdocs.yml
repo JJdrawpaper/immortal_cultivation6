@@ -1,0 +1,113 @@
+site_name: LeviLamina Docs
+repo_url: https://github.com/LiteLDev/LeviLamina
+docs_dir: contents
+
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - FAQ: faq.md
+
+  - Player Guides:
+    - Install:
+      - player_guides/install.md
+      - player_guides/install_on_docker.md
+    - player_guides/troubleshooting.md
+
+  - Developer Guides:
+    - Tutorials:
+      - developer_guides/tutorials/create_your_first_mod.md
+      - developer_guides/tutorials/publish_your_first_mod.md
+      - developer_guides/tutorials/publish_your_first_pack.md
+
+    - How-to Guides:
+      - developer_guides/how_to_guides/event_guide.md
+      - developer_guides/how_to_guides/interface_export_guide.md
+      - developer_guides/how_to_guides/find_function_guide.md
+      - developer_guides/how_to_guides/form_guide.md
+      - developer_guides/how_to_guides/hook_guide.md
+      - developer_guides/how_to_guides/i18n_guide.md
+      - developer_guides/how_to_guides/item_guide.md
+      - developer_guides/how_to_guides/command_guide.md
+      - developer_guides/how_to_guides/coro_guide.md
+
+    - API 🔗: https://lamina.levimc.org/api
+
+  - Maintainer Guides:
+    - maintainer_guides/cpp_style_guide.md
+
+  - Supported Versions: versions.md
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+  favicon: favicon.ico
+  logo: logo.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc
+  - tables
+  - pymdownx.arithmatex
+  - pymdownx.betterem
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji
+  - pymdownx.highlight:
+      auto_title: true
+      linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.smartsymbols
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist
+
+plugins:
+  - i18n:
+      languages:
+        - locale: en
+          default: true
+          name: English
+
+        - locale: zh
+          name: 中文
+          nav_translations:
+            Home: 主页
+            Quickstart: 快速开始
+            FAQ: 常见问题
+            Player Guides: 玩家指南
+            Install: 安装
+            Install on Docker: 在Docker上安装
+            Developer Guides: 开发者指南
+            Tutorials: 教程
+            How-to Guides: 如何做到······
+            API 🔗: 接口 🔗
+            Maintainer Guides: 维护者指南
+            Supported Versions: 支持的版本
+
+  - search

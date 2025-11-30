@@ -1,5 +1,5 @@
 #pragma once
-
+#include <ll/api/event/ListenerBase.h>
 #include "ll/api/mod/NativeMod.h"
 
 namespace my_mod {
@@ -28,6 +28,7 @@ public:
 
 private:
     ll::mod::NativeMod& mSelf;
+       ll::event::ListenerPtr mListener;
 };
 
 } // namespace my_mod

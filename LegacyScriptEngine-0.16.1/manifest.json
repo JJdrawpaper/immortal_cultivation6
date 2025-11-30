@@ -1,0 +1,16 @@
+{
+  "name": "${modName}",
+  "entry": "${modFile}",
+  "version": "${modVersion}",
+  "type": "native",
+  "description": "A plugin engine for running LLSE plugins on LeviLamina",
+  "author": "LiteLDev",
+  "dependencies": [
+    {
+      "name": "LegacyMoney"
+    },
+    {
+      "name": "LegacyRemoteCall"
+    }
+  ]
+}
